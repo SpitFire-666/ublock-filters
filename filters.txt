@@ -1153,7 +1153,7 @@ global.stun.twilio.com
 go.ezodn.com
 go.goaserv.com
 go.redirectingat.com
-go.trouter.teams.microsoft.com
+! go.trouter.teams.microsoft.com ! Note, breaks Teams web meetings
 googleads.g.doubleclick.net
 grs.dbankcloud.asia
 grs.dbankcloud.cn
