@@ -7171,8 +7171,6 @@ https://soyboyrad.io/player-releases/*/milkdrop.css
 https://soyboyrad.io/player-releases/*/milkdrop/modes.js
 https://soyboyrad.io/background-poster.jpg
 
-
-
 $removeparam=attribution_id,domain=gofundme.com
 $removeparam=lang,domain=gofundme.com
 $removeparam=ts,domain=gofundme.com
@@ -7204,7 +7202,6 @@ https://cdn-static-design-system.fresha.com/lottie/ill-anim-confirmed-delayed-on
 www.songtexte.com##.prmtnTop.prmtnKeepHeight.hidden-print.visible-lg.visible-md
 www.songtexte.com##.prmtnContentRight.prmtnContentMin
 
-
 https://www.livescience.com/vite/assets/cookies-*.js
 
 medium.com##.sj.si.sh.m
@@ -7218,3 +7215,30 @@ https://www.independent.co.uk/_build/init_register_wall
 www.independent.co.uk###main > .hydrate-root
 
 rocksdiscoverymuseum.com##.message
+
+#block inline search links in reddit comments
+www.reddit.com##search-telemetry-tracker > search-telemetry-tracker > a > .align-middle.ml-2xs
+www.reddit.com##search-telemetry-tracker > search-telemetry-tracker > a:style(pointer-events: none !important; color: #2A3C42 !important; border-style: none !important; padding: 0px !important;)
+www.reddit.com##search-telemetry-tracker:style(cursor: text !important;)
+
+https://www.nytimes.com/statsig/
+https://www.nytimes.com/svc/onsite-messaging/
+https://www.nytimes.com/vi-assets/static-assets/chunks/SaleUrgencyGift-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/useTrapFocus-*.js
+https://myaccount.nytimes.com/
+https://www.nytimes.com/vi-assets/static-assets/chunks/EmailSignup-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/tracking-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/ReviewAffiliates-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/Modal-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/TranslationLinks-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/NativeShareButton-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/getNewsletterProduct-B-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/useUserDataForNewsletter-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/VideoShareButton-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/AccessibilityLabel-*.js
+statsigapi.net
+samizdat-graphql.nytimes.com
+static01.nyt.com/ads/
+
+https://ejjl.fa.ap1.oraclecloud.com/cs/
+ejjl.fa.ap1.oraclecloud.com##.narrow.cookie-consent-site
