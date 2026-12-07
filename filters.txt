@@ -7218,7 +7218,7 @@ rocksdiscoverymuseum.com##.message
 
 #block inline search links in reddit comments
 www.reddit.com##search-telemetry-tracker > search-telemetry-tracker > a > .align-middle.ml-2xs
-www.reddit.com##search-telemetry-tracker > search-telemetry-tracker > a:style(pointer-events: none !important; color: #2A3C42 !important; border-style: none !important; padding: 0px !important;)
+www.reddit.com##search-telemetry-tracker > search-telemetry-tracker > a:style(pointer-events: none !important; color: #d8e5ea !important; border-style: none !important; padding: 0px !important;)
 www.reddit.com##search-telemetry-tracker:style(cursor: text !important;)
 
 https://www.nytimes.com/statsig/
