@@ -2,6 +2,7 @@
 ! Expires: 1 days
 ! Description: Remove all the 💩. Newsletter banners, spyware, tracking, cookies,social share buttons, notifications, annoyances, ads, popups, malware, fake download buttons and more rubbish that gets in the way.
 ! Homepage: https://github.com/SpitFire-666/ublock-filters/
+! SCROLL FIX: domain.com##html:style(overflow: auto !important;)
 
 ! TLDs
 ||zip^
