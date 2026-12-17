@@ -12,6 +12,14 @@
 ! ||xyz^ ! commented out due to some streams requiring it!
 ! ||to^ ! commented out as it blocked torrent sites
 
+cdn.cookielaw.org
+cookielaw.org
+atlassian-cookies.prod-east.frontend.public.atl-paas.net
+api.breinify.com
+gostatera.com
+vault.gostatera.com
+
+emailmarketing.maxwellmediallc.com
 metrics.rapidedge.io
 visitor.abmatic.ai
 thanks.is
@@ -7243,3 +7251,18 @@ static01.nyt.com/ads/
 
 https://ejjl.fa.ap1.oraclecloud.com/cs/
 ejjl.fa.ap1.oraclecloud.com##.narrow.cookie-consent-site
+
+https://substackcdn.com/bundle/assets/CookieConsentFooter-*.js
+https://substackcdn.com/bundle/assets/ChatAppUpsell-*.js
+https://substackcdn.com/bundle/assets/CookieConsentFooter-*.css
+https://substackcdn.com/bundle/assets/useEmailCheck-*.js
+https://substackcdn.com/bundle/assets/IntroPopup-*.css
+https://substackcdn.com/bundle/assets/Popover-*.css
+https://substackcdn.com/bundle/assets/Popover-*.js
+
+chipstrat.com##article > [class*="_subscribeDialog_"]
+chipstrat.com##article > [class*="_background_"]
+https://substackcdn.com/bundle/assets/ChatAppUpsell-*.css
+https://substackcdn.com/bundle/assets/ChatAppUpsell-*.js
+
+redditstatic.com/shreddit/en-US/shreddit-sidebar-ad-*.js
