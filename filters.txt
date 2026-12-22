@@ -1,6 +1,7 @@
 ! Title: SpitFire-666: 🛩️ uBlock Filters
 ! Expires: 1 days
-! Description: Remove all the 💩. Newsletter banners, spyware, tracking, cookies,social share buttons, notifications, annoyances, ads, popups, malware, fake download buttons and more rubbish that gets in the way.
+! Description: Remove 🍪 📰 💩 
+! Newsletter banners, spyware, tracking, cookies,social share buttons, notifications, annoyances, ads, popups, malware, fake download buttons and more rubbish that gets in the way.
 ! Homepage: https://github.com/SpitFire-666/ublock-filters/
 ! SCROLL FIX: domain.com##html:style(overflow: auto !important;)
 
@@ -7172,7 +7173,6 @@ www.watzatsong.com##.sidebar_lhs
 
 www.theaureview.com##.heateor_sss_bottom_sharing.heateor_sss_vertical_sharing.heateor_sss_sharing_container
 
-
 https://soyboyrad.io/globe/
 https://soyboyrad.io/player-releases/*/milkdrop.js
 https://static.cbox.ws/snd/blip1.ogg
@@ -7189,12 +7189,10 @@ $removeparam=origin=inapp,domain=linkedin.com
 
 dynatrace.com
 
-
 www.thedrive.com##.flipboard-remove.pw-incontent-excluded.recurrent-newsletter-email-block-on-top
 www.thedrive.com##.pw-incontent-excluded
 
 onlineradiobox.com###alert_mahjong > .alert__content > li
-
 onlineradiobox.com##.playmarket
 ||cdn.onlineradiobox.com/img/bgs4.jpg$image
 onlineradiobox.com###alert_mahjong
@@ -7266,3 +7264,193 @@ https://substackcdn.com/bundle/assets/ChatAppUpsell-*.css
 https://substackcdn.com/bundle/assets/ChatAppUpsell-*.js
 
 redditstatic.com/shreddit/en-US/shreddit-sidebar-ad-*.js
+
+share.yoto.co##.share-footer.Footer_appDownloadBar__AjVnR
+
+soyboyrad.io##.video-background
+
+stockanalysis.com##.dark\:bg-dark-775.py-2.px-2.bg-gray-light.border-default.border-b.gap-2.items-center.flex
+
+||soyboyrad.io/smallring.gif$image
+
+www.nytimes.com##.conversion-banner
+
+michaelasscho.substack.com##.subscribeDialog-ApxQJS.pc-borderRadius-md.border-detail-EGrm7T.bg-primary-zk6FDl.pc-reset.pc-boxShadow-xl.pc-flexDirection-column.pc-display-flex.pencraft
+michaelasscho.substack.com##.background-qPxN3C
+
+www.stevehuffphoto.com###webform_side_tab
+
+www.temu.com##.downloadsWithBottomBorder-3-05y.downloadsWrapper-RLshn
+
+onlineradiobox.com##.player__promo > section
+||cdn.onlineradiobox.com/img/player__promo.jpg$image
+onlineradiobox.com##.player__promo > figure
+
+www.dailymail.com##.swipe-tutorial-wrapper
+www.dailymail.com##.swipe-tutorial
+
+www.qwant.com##.hcvWB
+
+onlineradiobox.com##.player__promo
+
+iz.ru##.adfox_15187057778291589
+
+www.benzinga.com##.to-\[\#1d446a\].from-\[\#082132\].bg-gradient-to-b.bg-\[\#082132\].w-full.h-20
+www.benzinga.com##div.max-h-\[250px\].min-h-\[250px\].min-w-\[300px\].\[\&_\[id\*\=\"google_ads\"\]\]\:mx-auto.\[\&_iframe\]\:mx-auto.\[\&\>div\]\:min-h-full.\[\&\>div\]\:justify-center.\[\&\>div\]\:w-full.\[\&\>div\]\:flex.\[\&\>div\]\:mx-auto.overflow-hidden.text-center.items-start.justify-center.flex.shrink-0.mx-auto.freestar-ad-placement.ad-reserved
+www.benzinga.com##.w-full.ad-reserved.gsrxcI.ConnatixBlock__ConnatixVideoWrapper-sc-b1115616-0
+
+thelooker.thedailybeast.com##.w-full.bg-\[var\(--components-nl-signup-color-surface\)\].flex-col.flex
+thelooker.thedailybeast.com###outstream-video-ad-wrap
+
+www.watchcrunch.com##.z-10.inset-0.absolute
+
+www.theguardian.com##.dcr-2mki16
+
+www.newsweek.com###piano-inline-engagement
+www.newsweek.com###piano-EOA-unit
+
+observer.co.uk##div._mh-296875023._mw-1296569216._m-367375472._w-1646821508._d-1707781162._f-2057920087._p-1021290656.is_View
+
+www.benzinga.com##.w-full.ad-reserved-sized.ad-reserved
+www.benzinga.com##.bz-wnstn-ready.bz-wnstn-offset.bz-wnstn-chat.my-chat-container
+
+www.reddit.com###configured-xpromo-max_login_direct_blocking
+www.reddit.com###answers-suggested-queries-mosaic
+www.reddit.com###xpromo-small-header
+www.reddit.com##.relative.share-dropdown-menu
+
+onlineradiobox.com##.a15l1k
+
+us-radio.com##.top-banner-primary
+
+www.techradar.com##.exit-intent__background
+
+manofmany.com##.dark\:border-white\/20.border-black\/10.border-t.right-0.left-0.shadow-\[0_-4px_24px_rgba\(0\,0\,0\,0\.15\)\].dark\:text-white.dark\:bg-black.text-black.bg-white.duration-300.slide-in-from-bottom-4.animate-in.z-40.fixed
+
+www.reddit.com##.configured-xpromo-bottom-sheet-v2
+
+www.reddit.com###xpromo-bottom-sheet
+
+www.pcgamer.com##.page-widget-area-100
+
+outlook.live.com##.container-179
+
+talkback.sh##.sm\:p-4.p-3.z-50.bottom-0.inset-x-0.fixed
+
+www.myabandonware.com##.mawa-units
+www.myabandonware.com##.mawa-slot--sticky_footer.mawa-slot
+www.myabandonware.com##body > div:nth-of-type(6)
+www.myabandonware.com##.mawa-slot--content_pair.mawa-slot
+www.myabandonware.com##.mawa-place--top.mawa-place.o-container
+
+https://www.nytimes.com/statsig/
+https://www.nytimes.com/svc/onsite-messaging/
+https://www.nytimes.com/vi-assets/static-assets/chunks/SaleUrgencyGift-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/useTrapFocus-*.js
+https://myaccount.nytimes.com/
+https://www.nytimes.com/vi-assets/static-assets/chunks/EmailSignup-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/tracking-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/ReviewAffiliates-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/Modal-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/TranslationLinks-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/NativeShareButton-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/getNewsletterProduct-B-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/useUserDataForNewsletter-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/VideoShareButton-*.js
+https://www.nytimes.com/vi-assets/static-assets/chunks/AccessibilityLabel-*.js
+statsigapi.net
+samizdat-graphql.nytimes.com
+static01.nyt.com/ads/
+ejjl.fa.ap1.oraclecloud.com##.narrow.cookie-consent-site
+
+https://ejjl.fa.ap1.oraclecloud.com/cs/
+
+forum.vcfed.org###js-post-419034
+
+https://www.azadvertizer.net/js/ga-consent.js
+
+https://samsungtizenos.com/build/assets/cookie-consent-*_.js
+
+www.theurbanlist.com##.nsm_dailymotion_in_article_wrapper
+www.thesun.co.uk##.wp-block-nypost-editor-newsletter
+www.newsbreak.com##.justify-center.items-center.flex-col.flex.z-50.bg-black\/50.w-screen.h-screen.fixed
+people.com##.not-sticky.gpt.leaderboard.has-right-label.mm-ads-gpt-adunit
+needtoknow.co.uk##.highlight-shares
+
+verifycdn.agego.com
+
+www.techradar.com##.vid-present
+www.express.co.uk##.superbanner
+www.landsale.co.uk##.adsbygoogle
+www.thescottishfarmer.co.uk##.desktop-standard-leaderboard.block-bottom-margin.mar-leaderboard--top
+www.allrecipes.com##.gpt.leaderboard.has-right-label.mm-ads-gpt-adunit.mm-ads-leaderboard-fixed.mm-ads-leaderboard-fixed-0.mm-ads-leaderboard-header.comp
+
+too-much-time.com##.ydrc-eo-open
+too-much-time.com##.bottom.swp_floating_horizontal_wrapper.nc_wrapper
+
+archive.org###donate_banner_desktop
+
+www.reddit.com##.overflow-hidden.relative.p-md.bg-neutral-background-weak.rounded-4.m-md.w-\[251px\].h-\[calc\(100vh-64px-56px\)\].flex-col.flex
+
+community.samsung.com/t5/scripts/*/SurveyPromptDialog.js
+community.samsung.com/t5/forums/v5/forumtopicpage.liabase.basebody.surveylauncher
+
+drsiggie.com##.category-parenting-advice.hentry.has-post-thumbnail.format-standard.status-publish.type-post.post.post-2556
+
+
+www.dallasobserver.com###RectangleNoLargeDisplay-inline-1
+
+||soyboyrad.io/thering.gif$image
+soyboyrad.io##.art-split
+
+
+ir.ebaystatic.com/cr/v/c01/logs.*.bundle.js
+ir.ebaystatic.com/cr/v/c01/radware_stormcaster_v24.js
+
+archive.org/includes/donate.php
+
+*/wp-content/cache/min/1/wp-content/plugins/jet-popup/
+
+www.newsweek.com###credential_picker_container
+www.newsweek.com##.desktop-social-share
+
+web.archive.org##body > font > font:nth-of-type(2) > font:nth-of-type(1)
+onlineradiobox.com##.projects-links
+
+recom-acs.aliexpress.com
+
+web.archive.org##a.social_button
+
+www.fitgirl-repacks-game.pro##._fsgh5435t_a9a6c2622-ph-ff-wrapper
+www.fitgirl-repacks-game.pro###a9a6c2622-ph-page-locker
+
+loudwire.com##.non-menu-content
+
+www.reddit.com##shreddit-comment-share-button.s\:block.hidden
+
+www.torrentdownload.info##table.table2:nth-of-type(1) > tbody > tr:nth-of-type(4) > td
+www.torrentdownload.info##table.table2:nth-of-type(1) > tbody > tr:nth-of-type(3)
+
+web.archive.org###header
+
+audiostorrent.com##.code-block-1.code-block > center > .buttonPress-128 > button
+
+www.limetorrents.fun##.torrentinfo > div > div > [href^="/leet2/"]
+
+songmeanings.com##.border-bottom.border-top.container_SMN_ATFR_300.ads
+songmeanings.com##.bg-f5.border-bottom.border-top.container_SMN_ATF_970.ads
+
+www.techpowerup.com##div.s--item:nth-of-type(4)
+
+forum.armbian.com##td
+
+||www.limetorrents.lol/static/images/gamestoday.jpg$image
+
+||www.golinuxcloud.com/wp-content/uploads/footer_background-1.svg$image
+www.golinuxcloud.com##.gb-container-531c267b.gb-container
+
+therarbg.com###DataTables_Table_0_wrapper
+
+forums.virtualbox.org##.signature
+
+www.torrentdownload.info##.relatedtorrents.table2 > tbody
