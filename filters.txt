@@ -1683,7 +1683,6 @@ form.flodesk.com
 prebid.andbeyond.media
 rtbpass-us.andbeyond.media
 in1.clevertap-prod.com
-viafoura.net
 pixel.roymorgan.com
 origami.secure.ownlocal.com
 brightcombid.marphezis.com
