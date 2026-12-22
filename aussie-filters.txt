@@ -1919,3 +1919,55 @@ searchlibrary.adelaide.edu.au###content_warning
 northcoteaquaticreccentre.com.au##.elementor-widget-text-editor.elementor-widget.elementor-widget-mobile__width-initial.elementor-element-51c60664.elementor-element > p
 
 www.aqwa.com.au##.f-copy-b2.color-blue-002e.l-footer-bar__bottom
+
+
+www.abc.net.au##.GlobalFooter_acknowledgementWrapper__CtyJ5
+www.itnews.com.au##.article-share-mobile
+www.commbank.com.au##.cookie-banner-text
+www.commbank.com.au##.cookie-banner-module
+www.nine.com.au##div.aYEKe.sc-bnqabg
+
+www.bayside.vic.gov.au##.block--acknowledgementofland.block--rich-text.block > .rich-text__body > p
+www.bayside.vic.gov.au##div.container-wider.container:nth-of-type(3) > .align-items-md-center.justify-content-md-between.d-flex
+
+www.kmart.com.au###credential_picker_iframe
+
+www.coles.com.au##.e1kielu03.css-1r43t2r.coles-targeting-themegridGrid
+
+www.stockandland.com.au##.flex-col.flex.z-30.bottom-0.sticky
+www.stockandland.com.au##.bg-gray-600.md\:hidden.block
+www.stockandland.com.au##.overflow-hidden.flex.min-h-\[250px\].justify-center.items-center
+www.radio-australia.org##.radio-detail-mobile-mrec
+
+www.realestate.com.au##.strip-advertisement.advert.EfhNO.AdvertisementWithDataSource__StyledAdvertisement-sc-1ib4dbd-0
+
+www.outlawmedia.com.au##.p-5.rounded-lg.border-zinc-800.border.bg-zinc-950\/95.z-40.sm\:max-w-sm.sm\:bottom-6.sm\:right-6.sm\:left-auto.right-4.left-4.bottom-4.fixed
+www.outlawmedia.com.au##.border-zinc-800.border-b.pb-4.pt-3.px-4
+www.outlawmedia.com.au##.px-0.my-8.px-4
+
+www.outlawmedia.com.au##.p-4.rounded-lg.border-zinc-800.border.bg-zinc-950\/95.z-40.sm\:max-w-sm.sm\:bottom-6.sm\:left-auto.sm\:right-6.bottom-3.right-3.left-3.fixed
+
+
+www.nab.com.au##.responsivegrid--gutters-row.responsivegrid--gutters-col.responsivegrid--fixed.responsivegrid.root > .aem-Grid--default--12.aem-Grid--12.aem-Grid > .aem-GridColumn--default--12.aem-GridColumn.responsivegrid--gutters-row.responsivegrid--gutters-col.responsivegrid--fixed.responsivegrid > .aem-Grid--default--12.aem-Grid--12.aem-Grid > .aem-GridColumn--default--12.aem-GridColumn.parbase.text > .nab-text > p:nth-of-type(1)
+
+researchers.adelaide.edu.au##.acknowledgement-container
+
+seniorsdiscountclub.com.au##.firstad
+seniorsdiscountclub.com.au##.bbWrapper > div > div
+
+www.ntnews.com.au##.sticky.header_ads-container
+
+www.news.com.au##.LoaderBox
+
+www.bet365.com.au###TopPromotionInfo
+www.bet365.com.au###TopPromotion
+harpersbazaar.com.au##.ads-top
+
+www.afma.gov.au##.field__item.field--label-hidden.field--type-text-with-summary.field--name-body.field.text-formatted.clearfix > p
+taronga.org.au##div:nth-of-type(6)
+
+trove.nla.gov.au##html:style(overflow: auto !important;)
+login.nla.gov.au/new/realms/troveservices/protocol/openid-connect/3p-cookies/
+
+www.themonthly.com.au##.tp-modal
+www.themonthly.com.au##.tp-active
